@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="240" viewBox="0 0 1280 240" fill="none" role="img" aria-label="Kaggle Competitions">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071426"/>
+      <stop offset="1" stop-color="#0B2545"/>
+    </linearGradient>
+    <linearGradient id="title" x1="80" y1="90" x2="560" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#7DD3FC"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="80" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#20BEFF"/>
+      <stop offset="0.55" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(1120 0) rotate(125) scale(420 300)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#20BEFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#20BEFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#FFFFFF" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="240" fill="url(#bg)"/>
+  <rect width="1280" height="240" fill="url(#grid)"/>
+  <rect width="1280" height="240" fill="url(#glow)"/>
+
+  <circle cx="1200" cy="240" r="130" stroke="#20BEFF" stroke-opacity="0.12"/>
+  <circle cx="1200" cy="240" r="170" stroke="#818CF8" stroke-opacity="0.08"/>
+
+  <text x="80" y="78" fill="#7DD3FC" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="4">СОРЕВНОВАНИЯ · РЕШЕНИЯ · РЕЗУЛЬТАТЫ</text>
+
+  <text x="78" y="132" fill="url(#title)" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="42" font-weight="700">Kaggle Competitions</text>
+
+  <text x="80" y="170" fill="#94A3B8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18">Ноутбуки, пайплайны и разбор решений</text>
+
+  <rect x="80" y="192" width="160" height="4" rx="2" fill="url(#accent)"/>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600">
+    <rect x="790" y="150" width="118" height="38" rx="19" fill="#0A1A2F" stroke="#20BEFF" stroke-opacity="0.55"/>
+    <text x="849" y="174" fill="#7DD3FC" text-anchor="middle">CLASSIC ML</text>
+    <rect x="920" y="150" width="86" height="38" rx="19" fill="#0A1A2F" stroke="#38BDF8" stroke-opacity="0.55"/>
+    <text x="963" y="174" fill="#7DD3FC" text-anchor="middle">NLP</text>
+    <rect x="1018" y="150" width="76" height="38" rx="19" fill="#0A1A2F" stroke="#818CF8" stroke-opacity="0.55"/>
+    <text x="1056" y="174" fill="#A5B4FC" text-anchor="middle">CV</text>
+  </g>
+</svg>
